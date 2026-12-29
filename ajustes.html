@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en" translate="no">
+<meta charset="utf-8">
+<title>Tobira</title>
+<link rel="stylesheet" href="tobira.css">
+<link rel="stylesheet" href="ajustes.css">
+<body>
+<main>
+  <h1><img src="iconos/48.png" alt="" width="28" height="28"> Tobira</h1>
+  <h2 data-say="tema"></h2>
+  <div class="temas" id="temas" role="radiogroup"></div>
+  <h2 data-say="queBusca"></h2>
+  <p data-say="soloPestanas"></p>
+  <label><input type="checkbox" data-permiso="bookmarks"> <span data-say="favoritos"></span></label>
+  <label><input type="checkbox" data-permiso="history"> <span data-say="historial"></span></label>
+  <h2 data-say="cursor"></h2>
+  <label><input type="checkbox" data-permiso="*"> <span data-say="cursorSitios"></span></label>
+  <p data-say="cursorNota"></p>
+  <h2 data-say="tecla"></h2>
+  <div class="tecla"><kbd id="tecla"></kbd> <button type="button" id="cambiar" data-say="cambiarTecla"></button></div>
+</main>
+<script type="module" src="ajustes.js"></script>
+</body>
+</html>

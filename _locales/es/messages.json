@@ -1,0 +1,149 @@
+{
+  "nombre": {
+    "message": "Tobira"
+  },
+  "descripcion": {
+    "message": "Brinca entre tus pestañas con el teclado: ve, busca, abre y cierra sin tocar el mouse."
+  },
+  "atajo": {
+    "message": "Abrir o cerrar Tobira"
+  },
+  "sinTitulo": {
+    "message": "Sin título"
+  },
+  "irA": {
+    "message": "Ir a $DATO$",
+    "placeholders": {
+      "dato": {
+        "content": "$1"
+      }
+    }
+  },
+  "buscarEn": {
+    "message": "Buscar «$DATO$»",
+    "placeholders": {
+      "dato": {
+        "content": "$1"
+      }
+    }
+  },
+  "pestanaNueva": {
+    "message": "Pestaña nueva"
+  },
+  "enBlanco": {
+    "message": "Pestaña en blanco"
+  },
+  "estaVentana": {
+    "message": "Esta ventana"
+  },
+  "otraVentana": {
+    "message": "Otra ventana"
+  },
+  "pestanas": {
+    "message": "Pestañas"
+  },
+  "favoritos": {
+    "message": "Favoritos"
+  },
+  "historial": {
+    "message": "Historial"
+  },
+  "abrir": {
+    "message": "Abrir"
+  },
+  "nada": {
+    "message": "No hay pestañas"
+  },
+  "confirma": {
+    "message": "x otra vez para cerrarla"
+  },
+  "escribeDireccion": {
+    "message": "Dirección o búsqueda"
+  },
+  "escribeBusca": {
+    "message": "Busca una pestaña"
+  },
+  "escribeTodo": {
+    "message": "Busca una pestaña o una página que conoces"
+  },
+  "paraBuscar": {
+    "message": "i o / para buscar"
+  },
+  "una": {
+    "message": "1 pestaña"
+  },
+  "varias": {
+    "message": "$DATO$ pestañas",
+    "placeholders": {
+      "dato": {
+        "content": "$1"
+      }
+    }
+  },
+  "mover": {
+    "message": "Moverte"
+  },
+  "ir": {
+    "message": "Ir"
+  },
+  "cerrar": {
+    "message": "Cerrar"
+  },
+  "nueva": {
+    "message": "Nueva"
+  },
+  "recuperar": {
+    "message": "Recuperar"
+  },
+  "buscar": {
+    "message": "Buscar"
+  },
+  "salir": {
+    "message": "Salir"
+  },
+  "regresar": {
+    "message": "Regresar"
+  },
+  "ajustes": {
+    "message": "Ajustes"
+  },
+  "tema": {
+    "message": "Tema"
+  },
+  "auto": {
+    "message": "Como el sistema"
+  },
+  "claro": {
+    "message": "Claro"
+  },
+  "oscuro": {
+    "message": "Oscuro"
+  },
+  "archivo": {
+    "message": "De colores.json"
+  },
+  "queBusca": {
+    "message": "Dónde busca"
+  },
+  "soloPestanas": {
+    "message": "Siempre busca en tus pestañas abiertas. Lo demás está apagado hasta que lo prendas."
+  },
+  "cursor": {
+    "message": "Dónde cae el cursor"
+  },
+  "cursorSitios": {
+    "message": "Ponerlo en el cuadro de escribir de un chat, en cualquier sitio"
+  },
+  "cursorNota": {
+    "message": "Chrome dirá que puede leer tus páginas. Tobira solo busca ese cuadro. Sin esto, funciona en las pestañas donde ya la abriste."
+  },
+  "tecla": {
+    "message": "Atajo"
+  },
+  "cambiarTecla": {
+    "message": "Cambiarlo en Chrome"
+  },
+  "sinTecla": {
+    "message": "Ninguno"
+  }
+}

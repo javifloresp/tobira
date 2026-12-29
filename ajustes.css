@@ -1,0 +1,16 @@
+html, body { height: auto; min-height: 100%; overflow: auto; background: var(--fondo); }
+body { padding: 48px 20px; }
+main { width: min(520px, 100%); border: 0; box-shadow: none; animation: none; }
+h1 { display: flex; align-items: center; gap: 10px; font-size: 22px; }
+h2 { font-size: 14px; color: var(--letra); padding: 0; margin: 30px 0 10px; }
+p { color: var(--letra2); font-size: 13px; line-height: 1.5; margin: 6px 0; }
+label { display: flex; align-items: center; gap: 10px; min-height: 40px; cursor: pointer; }
+input[type="checkbox"], input[type="radio"] { width: 18px; height: 18px; flex: none; accent-color: var(--color); }
+.temas { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0 12px; }
+.tecla { display: flex; align-items: center; gap: 12px; }
+.tecla kbd { font-size: 13px; padding: 6px 10px; }
+button { font: inherit; font-weight: 600; color: var(--letra); background: var(--campo); border: 0; border-radius: 10px; min-height: 36px; padding: 0 14px; cursor: pointer; }
+button:hover { background: var(--elegido); }
+:focus-visible { outline: 2px solid var(--color); outline-offset: 2px; }
+:root[data-tema="claro"] { color-scheme: light; }
+@media (prefers-color-scheme: light) { :root[data-tema="auto"]:not([style]) { color-scheme: light; } }

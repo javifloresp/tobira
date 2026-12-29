@@ -1,0 +1,149 @@
+{
+  "nombre": {
+    "message": "Tobira"
+  },
+  "descripcion": {
+    "message": "Jump between your tabs from the keyboard: go, find, open and close without touching the mouse."
+  },
+  "atajo": {
+    "message": "Open or close Tobira"
+  },
+  "sinTitulo": {
+    "message": "Untitled"
+  },
+  "irA": {
+    "message": "Go to $DATO$",
+    "placeholders": {
+      "dato": {
+        "content": "$1"
+      }
+    }
+  },
+  "buscarEn": {
+    "message": "Search “$DATO$”",
+    "placeholders": {
+      "dato": {
+        "content": "$1"
+      }
+    }
+  },
+  "pestanaNueva": {
+    "message": "New tab"
+  },
+  "enBlanco": {
+    "message": "Blank tab"
+  },
+  "estaVentana": {
+    "message": "This window"
+  },
+  "otraVentana": {
+    "message": "Another window"
+  },
+  "pestanas": {
+    "message": "Tabs"
+  },
+  "favoritos": {
+    "message": "Bookmarks"
+  },
+  "historial": {
+    "message": "History"
+  },
+  "abrir": {
+    "message": "Open"
+  },
+  "nada": {
+    "message": "No tabs"
+  },
+  "confirma": {
+    "message": "x again to close it"
+  },
+  "escribeDireccion": {
+    "message": "Address or search"
+  },
+  "escribeBusca": {
+    "message": "Find a tab"
+  },
+  "escribeTodo": {
+    "message": "Find a tab or a page you know"
+  },
+  "paraBuscar": {
+    "message": "i or / to search"
+  },
+  "una": {
+    "message": "1 tab"
+  },
+  "varias": {
+    "message": "$DATO$ tabs",
+    "placeholders": {
+      "dato": {
+        "content": "$1"
+      }
+    }
+  },
+  "mover": {
+    "message": "Move"
+  },
+  "ir": {
+    "message": "Go"
+  },
+  "cerrar": {
+    "message": "Close"
+  },
+  "nueva": {
+    "message": "New"
+  },
+  "recuperar": {
+    "message": "Reopen"
+  },
+  "buscar": {
+    "message": "Find"
+  },
+  "salir": {
+    "message": "Leave"
+  },
+  "regresar": {
+    "message": "Back"
+  },
+  "ajustes": {
+    "message": "Settings"
+  },
+  "tema": {
+    "message": "Theme"
+  },
+  "auto": {
+    "message": "Same as the system"
+  },
+  "claro": {
+    "message": "Light"
+  },
+  "oscuro": {
+    "message": "Dark"
+  },
+  "archivo": {
+    "message": "From colores.json"
+  },
+  "queBusca": {
+    "message": "What it searches"
+  },
+  "soloPestanas": {
+    "message": "Your open tabs are always searched. The rest is off until you turn it on."
+  },
+  "cursor": {
+    "message": "Where the cursor lands"
+  },
+  "cursorSitios": {
+    "message": "Put it in the message box of a chat, on any site"
+  },
+  "cursorNota": {
+    "message": "Chrome will say it can read your pages. Tobira only looks for that box. Without this it works in the tabs where you have opened it."
+  },
+  "tecla": {
+    "message": "Shortcut"
+  },
+  "cambiarTecla": {
+    "message": "Change it in Chrome"
+  },
+  "sinTecla": {
+    "message": "None"
+  }
+}
